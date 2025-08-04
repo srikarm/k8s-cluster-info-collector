@@ -1,13 +1,3 @@
-# Binaries
-k8s-cluster-info-collector
-collector
-consumer
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-
 # Test binary, built with `go test -c`
 *.test
 
